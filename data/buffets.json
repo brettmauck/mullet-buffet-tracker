@@ -2455,5 +2455,20 @@
     "fortune": "Use your charm and personality to obtain your wishes.",
     "lat": 35.1423352,
     "lng": -85.248827
+  },
+  {
+    "id": "32ee5b10-fe83-4158-94be-d431893f15cd",
+    "date": "2026-12-02",
+    "name": "Dragon Buffet",
+    "address": "6200 Brandt Pike, Dayton, OH 45424",
+    "yelp": 2.6,
+    "mullet": 2.4,
+    "gooning": true,
+    "pizza": false,
+    "cost": 38.1,
+    "link": "https://www.instagram.com/share/BAES_WPLyI",
+    "fortune": "",
+    "lat": 39.842925425497,
+    "lng": -84.116110319211
   }
 ]
