@@ -2470,5 +2470,20 @@
     "fortune": "",
     "lat": 39.842925425497,
     "lng": -84.116110319211
+  },
+  {
+    "id": "5fe8e640-c5af-4300-8329-db28ba3bebea",
+    "date": "2026-12-04",
+    "name": "Luck Star Buffet",
+    "address": "8234 Telegraph Rd #2229, Taylor, MI 48180",
+    "yelp": 2,
+    "mullet": 1.7,
+    "gooning": true,
+    "pizza": true,
+    "cost": 25.42,
+    "link": "https://www.instagram.com/share/BAVtIXtW9t",
+    "fortune": "",
+    "lat": 42.2474444,
+    "lng": -83.2701244
   }
 ]
