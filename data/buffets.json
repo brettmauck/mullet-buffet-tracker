@@ -2487,6 +2487,21 @@
     "lng": -83.2701244
   },
   {
+    "id": "a5eb0020-bb88-44db-b3ca-05d4cbacbf22",
+    "date": "2026-12-05",
+    "name": "Fuji Buffet",
+    "address": "Madison Place, 32153 John R Rd, Madison Heights, MI 48071",
+    "yelp": 3.7,
+    "mullet": 3,
+    "gooning": true,
+    "pizza": null,
+    "cost": 46.6,
+    "link": "https://www.instagram.com/share/BAb4nDgRzC",
+    "fortune": "1. Your next reward may be one step away. 2. Something worth finding is hiding in plain sight.",
+    "lat": 42.529999131589,
+    "lng": -83.10693823004
+  },
+  {
     "id": "f6c14f03-3ef5-4844-a3c4-50e4c47a3480",
     "date": "2026-12-06",
     "name": "Hibachi Buffet",
