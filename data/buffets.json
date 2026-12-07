@@ -2485,5 +2485,20 @@
     "fortune": "",
     "lat": 42.2474444,
     "lng": -83.2701244
+  },
+  {
+    "id": "f6c14f03-3ef5-4844-a3c4-50e4c47a3480",
+    "date": "2026-12-06",
+    "name": "Hibachi Buffet",
+    "address": "33431 Van Dyke Ave, Sterling Heights, MI 48312",
+    "yelp": 2.3,
+    "mullet": 2.5,
+    "gooning": true,
+    "pizza": false,
+    "cost": 37.45,
+    "link": "https://www.instagram.com/share/BAYcqNFfVQ",
+    "fortune": "The hottest part of your day may still be ahead.",
+    "lat": 42.540021829184,
+    "lng": -83.029142755995
   }
 ]
